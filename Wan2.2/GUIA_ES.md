@@ -16,47 +16,50 @@ Código fuente de **Wan 2.2** (Alibaba / Wan-AI, licencia Apache 2.0, ver `LICEN
 
 ¿Sin GPU? Puedes alquilar una por horas (RunPod, Vast.ai, Lambda, Google Colab Pro, etc.).
 
-## 1. Instalar
+## Paso a paso con una GPU alquilada en RunPod (si no tienes GPU propia)
+
+1. Crea una cuenta en https://runpod.io y recarga unos 10 €.
+2. Pulsa **Deploy / Pods**, elige una **RTX 4090** (24 GB) — o una **A100/H100 80 GB** para la calidad máxima — y la plantilla **RunPod PyTorch**. Pon al menos **100 GB** de disco (*Container/Volume Disk*).
+3. Cuando arranque, pulsa **Connect → Web Terminal** (o Jupyter → Terminal) y pega:
 
 ```bash
-cd Wan2.2
+git clone -b claude/ecstatic-maxwell-qzd86x https://github.com/novemiaoficial-netizen/video.git
+cd video/Wan2.2
+bash instalar.sh
+```
+
+(Si el repositorio es privado, GitHub te pedirá usuario y un *token* como contraseña.)
+
+4. Genera tu vídeo:
+
+```bash
+bash generar.sh "A woman walks down a street in Madrid at sunset, golden light, handheld camera, realistic documentary style"
+```
+
+5. El vídeo aparece en `video/Wan2.2/videos/`. Descárgalo desde el explorador de archivos de Jupyter (clic derecho → Download).
+6. **Apaga el Pod (Stop/Terminate) al terminar**: se cobra mientras esté encendido.
+
+Con tu propio PC (Linux con NVIDIA de 24 GB o más) los pasos son los mismos desde el punto 3.
+
+## Uso de los scripts
+
+| Qué quieres | Comando |
+|---|---|
+| Instalar (una vez) | `bash instalar.sh` |
+| Instalar modelos de máxima calidad (GPU 80 GB) | `bash instalar.sh grande` |
+| Texto → vídeo | `bash generar.sh "descripción"` |
+| Imagen → vídeo | `bash generar.sh "descripción" mifoto.jpg` |
+| Máxima calidad | `CALIDAD=grande bash generar.sh "descripción" [foto.jpg]` |
+
+Cada vídeo dura unos 5 s y tarda varios minutos en generarse (más en la RTX 4090 que en una H100).
+
+## Uso manual (sin scripts)
+
+```bash
 pip install -r requirements.txt
-# si flash_attn falla al compilar:
-pip install flash-attn --no-build-isolation
-```
-
-Requisitos: Python 3.10+, PyTorch ≥ 2.4 con CUDA.
-
-## 2. Descargar los pesos
-
-```bash
-pip install "huggingface_hub[cli]"
 huggingface-cli download Wan-AI/Wan2.2-TI2V-5B --local-dir ./Wan2.2-TI2V-5B
+python generate.py --task ti2v-5B --size 1280*704 --ckpt_dir ./Wan2.2-TI2V-5B --offload_model True --convert_model_dtype --t5_cpu --prompt "Tu descripción"
 ```
-
-(Cambia `TI2V-5B` por `T2V-A14B`, `I2V-A14B`, `S2V-14B` o `Animate-14B` según el modelo.)
-
-## 3. Generar un vídeo
-
-**Texto → vídeo (5B, una GPU de 24 GB):**
-
-```bash
-python generate.py --task ti2v-5B --size 1280*704 --ckpt_dir ./Wan2.2-TI2V-5B --offload_model True --convert_model_dtype --t5_cpu --prompt "Plano cinematográfico de una mujer caminando por una calle de Madrid al atardecer, luz dorada, cámara en mano, estilo documental realista"
-```
-
-**Imagen → vídeo (5B):**
-
-```bash
-python generate.py --task ti2v-5B --size 1280*704 --ckpt_dir ./Wan2.2-TI2V-5B --offload_model True --convert_model_dtype --t5_cpu --image examples/i2v_input.JPG --prompt "El gato mira a cámara mientras la brisa del mar mueve su pelo"
-```
-
-**Texto → vídeo, máxima calidad (A14B):**
-
-```bash
-python generate.py --task t2v-A14B --size 1280*720 --ckpt_dir ./Wan2.2-T2V-A14B --offload_model True --convert_model_dtype --prompt "Tu descripción aquí"
-```
-
-El vídeo `.mp4` se guarda en la carpeta actual.
 
 ## Consejos para que parezca real
 
