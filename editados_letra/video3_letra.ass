@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 996
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: W,Inter SemiBold,34,&H00FFFFFF,&H00FFFFFF,&H64000000,&H78000000,0,0,0,0,100,100,0,0,1,0.6,1.2,5,40,40,0,1
+Style: R,Inter SemiBold,34,&H002222E6,&H002222E6,&H64000000,&H78000000,0,0,0,0,100,100,0,0,1,0.6,1.2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.40,0:00:02.34,W,,0,0,0,,{\pos(540,468)}rojo rojo rojo
+Dialogue: 0,0:00:02.34,0:00:03.25,R,,0,0,0,,{\pos(540,468)}mi puta tiene los
+Dialogue: 0,0:00:03.25,0:00:04.34,W,,0,0,0,,{\pos(540,468)}ojos sharingan
+Dialogue: 0,0:00:04.34,0:00:05.56,R,,0,0,0,,{\pos(540,468)}ya pegue el toto
+Dialogue: 0,0:00:05.56,0:00:06.13,W,,0,0,0,,{\pos(540,468)}ahora quiero
+Dialogue: 0,0:00:06.13,0:00:06.84,R,,0,0,0,,{\pos(540,468)}follármela en la
+Dialogue: 0,0:00:06.84,0:00:07.56,W,,0,0,0,,{\pos(540,468)}culinan
+Dialogue: 0,0:00:07.56,0:00:08.38,R,,0,0,0,,{\pos(540,468)}por purina encima
+Dialogue: 0,0:00:08.38,0:00:09.07,W,,0,0,0,,{\pos(540,468)}de la mesa los
+Dialogue: 0,0:00:09.07,0:00:09.93,R,,0,0,0,,{\pos(540,468)}bloques miden como
+Dialogue: 0,0:00:09.93,0:00:10.82,W,,0,0,0,,{\pos(540,468)}una página
+Dialogue: 0,0:00:10.82,0:00:11.42,R,,0,0,0,,{\pos(540,468)}no me gusta cómo
+Dialogue: 0,0:00:11.42,0:00:12.09,W,,0,0,0,,{\pos(540,468)}actúas que alguien

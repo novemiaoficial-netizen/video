@@ -1,0 +1,28 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 996
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: W,Inter SemiBold,34,&H00FFFFFF,&H00FFFFFF,&H64000000,&H78000000,0,0,0,0,100,100,0,0,1,0.6,1.2,5,40,40,0,1
+Style: R,Inter SemiBold,34,&H002222E6,&H002222E6,&H64000000,&H78000000,0,0,0,0,100,100,0,0,1,0.6,1.2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.65,0:00:01.62,W,,0,0,0,,{\pos(540,468)}esta noche sí se
+Dialogue: 0,0:00:01.62,0:00:02.59,R,,0,0,0,,{\pos(540,468)}peca la pare con
+Dialogue: 0,0:00:02.59,0:00:03.20,W,,0,0,0,,{\pos(540,468)}los rompe
+Dialogue: 0,0:00:03.20,0:00:04.16,R,,0,0,0,,{\pos(540,468)}discoteca ciento
+Dialogue: 0,0:00:04.16,0:00:04.71,W,,0,0,0,,{\pos(540,468)}ochenta
+Dialogue: 0,0:00:04.71,0:00:05.66,R,,0,0,0,,{\pos(540,468)}y ocho dentro de
+Dialogue: 0,0:00:05.66,0:00:06.69,W,,0,0,0,,{\pos(540,468)}un seat ibiza
+Dialogue: 0,0:00:06.69,0:00:07.55,R,,0,0,0,,{\pos(540,468)}wow
+Dialogue: 0,0:00:07.55,0:00:08.48,W,,0,0,0,,{\pos(540,468)}baby no sé si
+Dialogue: 0,0:00:08.48,0:00:09.57,R,,0,0,0,,{\pos(540,468)}te renta morirte
+Dialogue: 0,0:00:09.57,0:00:10.56,W,,0,0,0,,{\pos(540,468)}por uno que no
+Dialogue: 0,0:00:10.56,0:00:11.71,R,,0,0,0,,{\pos(540,468)}te haga letras de
+Dialogue: 0,0:00:11.71,0:00:12.67,W,,0,0,0,,{\pos(540,468)}amor
+Dialogue: 0,0:00:12.67,0:00:13.47,R,,0,0,0,,{\pos(540,468)}baby yo sé que
+Dialogue: 0,0:00:13.47,0:00:13.82,W,,0,0,0,,{\pos(540,468)}te gustan los bandidos
