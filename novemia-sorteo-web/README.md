@@ -12,3 +12,8 @@ Para regenerarlo, desde `src/`:
     ffmpeg -framerate 30 -i fr/%04d.jpg -i mix.wav -pix_fmt yuv420p -crf 16 -af loudnorm=I=-14:TP=-1.5 -t 20 out.mp4
 
 Textos en `index.html`; tiempos en `main.js`.
+
+## Versión 2 (profesional, 44 s)
+
+`v2/novemia-webs-profesionales-sorteo.mp4`. Mismos pasos desde `v2/src/`, ejecutando antes `node shots.cjs`
+(captura las webs de ejemplo de `sites.html`) y usando `-t 44`. Las webs son ejemplos de diseño, no clientes reales. Fotos de Unsplash.
