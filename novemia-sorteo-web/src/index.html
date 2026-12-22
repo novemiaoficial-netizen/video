@@ -1,0 +1,65 @@
+<!doctype html><meta charset=utf8><style>
+@font-face{font-family:SG;src:url(space-grotesk-latin-wght-normal.woff2);font-weight:300 700}
+@font-face{font-family:MR;src:url(manrope-latin-wght-normal.woff2);font-weight:200 800}
+*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;overflow:hidden;position:relative;font-family:MR;color:#112240;background:#fff}
+.bg{position:absolute;inset:0;background:radial-gradient(900px 900px at 50% 34%,#fff,#F7F8FA 55%,#D9DEE5)}
+#navy{background:radial-gradient(1000px 1000px at 50% 42%,#1b3b7d,#0B2459 70%);z-index:4;visibility:hidden}#lite2{z-index:5}
+#gl{position:absolute;inset:0;width:1080px;height:1920px}
+.sc{position:absolute;inset:0;z-index:3;visibility:hidden}
+.ln{display:block;overflow:hidden;padding:.06em 0 .2em;margin-bottom:-.2em}.ln>span{display:block;will-change:transform}
+.T{font-family:SG;font-weight:700;letter-spacing:-.045em;line-height:1.02;position:absolute;left:0;right:0;text-align:center}
+.g span,.g{color:#B5842A}
+#stage{position:absolute;inset:0;z-index:2;perspective:2200px}
+#card{position:absolute;left:0;top:0;transform-style:preserve-3d;visibility:hidden}
+#ticket{position:absolute;width:900px;height:540px;left:-450px;top:-270px;filter:drop-shadow(0 40px 45px rgba(11,36,89,.25))}
+#tk{position:absolute;inset:0;background:linear-gradient(120deg,#fffdf6,#f6ecd4);-webkit-mask:radial-gradient(circle at 0 50%,#0000 13px,#000 14px) 0 0/51% 36px repeat-y,radial-gradient(circle at 100% 50%,#0000 13px,#000 14px) 100% 0/51% 36px repeat-y;border-radius:10px}
+#tk .in{position:absolute;inset:26px 40px;border:4px solid #C89B3C;border-radius:14px;padding:26px 34px}
+.reels{display:flex;gap:14px;margin-top:26px;justify-content:center}.reel{width:132px;height:150px;overflow:hidden;background:#0B2459;border-radius:16px}.reel b{display:block;height:150px;line-height:150px;text-align:center;color:#fff;font:700 118px/150px SG}
+#stamp{position:absolute;left:130px;top:195px;width:640px;text-align:center;font:700 92px/1 SG;letter-spacing:-.02em;color:#0B2459;border:10px solid #0B2459;border-radius:20px;padding:22px 0 26px;background:rgba(255,253,246,.93);opacity:0}
+#web{position:absolute;width:900px;height:680px;left:-450px;top:-340px;transform:rotateY(180deg);border-radius:30px;overflow:hidden;background:#fff;box-shadow:0 50px 90px rgba(11,36,89,.28),0 0 0 2px rgba(11,36,89,.1)}
+#bar{height:78px;background:#EEF1F6;display:flex;align-items:center;padding:0 28px;gap:12px;position:relative}#bar i{width:20px;height:20px;border-radius:50%;background:#C3CAD6}#bar i:first-child{background:#C89B3C}
+#u{position:absolute;left:150px;right:120px;top:15px;height:48px;border-radius:24px;background:#fff}.url{position:absolute;left:28px;top:7px;font:600 26px/34px MR;color:#6B7280}
+.site{position:absolute;left:0;right:0;top:78px;bottom:0;overflow:hidden}
+.nm{position:absolute;left:52px;top:34px;font:700 38px SG;letter-spacing:-.03em}.nav{position:absolute;right:52px;top:42px;display:flex;gap:26px;font:600 25px MR;opacity:.75}
+.hh{position:absolute;left:52px;top:128px;font:700 74px/1.02 SG;letter-spacing:-.045em}.btn{position:absolute;left:52px;top:316px;width:290px;height:78px;border-radius:39px;font:700 30px/76px MR;text-align:center;background:#C89B3C;color:#0B2459}
+.art{position:absolute;right:46px;top:112px;width:310px;height:310px}
+.cards{position:absolute;left:52px;right:52px;bottom:30px;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.cards div{height:122px;border-radius:20px;padding:22px 24px;font:700 28px/1.2 MR}.cards small{display:block;font:600 24px MR;opacity:.7;margin-top:8px}
+.cur{position:absolute;z-index:8;width:92px;left:-14px;top:-8px;filter:drop-shadow(0 8px 10px rgba(11,36,89,.35));transform-origin:14px 8px;visibility:hidden}
+#cbar{position:absolute;left:110px;width:860px;top:1205px;height:136px;border-radius:68px;background:#fff;padding:0 54px;font:600 46px/136px MR;color:#6B7280}
+#typed{font:700 72px SG;color:#0B2459}#caret{display:inline-block;width:5px;height:62px;background:#C89B3C;vertical-align:-10px;margin-left:6px}
+#send{position:absolute;right:18px;top:18px;width:100px;height:100px;border-radius:50%;background:#D9DEE5}#send svg{position:absolute;left:25px;top:25px}
+#sent{position:absolute;left:0;right:0;top:1390px;text-align:center;font:700 50px MR;color:#F0D08A}
+#prof{position:absolute;left:130px;width:820px;top:690px;height:600px;border-radius:48px;background:#fff;box-shadow:0 60px 100px rgba(0,8,30,.45)}
+#fol{position:absolute;left:110px;right:110px;top:415px;height:140px;border-radius:70px;background:#C89B3C;color:#0B2459;font:800 58px/136px MR;text-align:center}#fol.done{background:#0B2459;color:#fff}#fol span{position:absolute;inset:0}
+#rip{position:absolute;left:350px;top:425px;width:120px;height:120px;border-radius:50%;border:8px solid #C89B3C;opacity:0}
+.chip{height:124px;border-radius:62px;font:800 50px/120px MR;padding:0 52px;white-space:nowrap}
+</style><body>
+<div class=bg></div>
+<div id=stage><div id=card>
+ <div id=ticket><div id=tk><div class=in><div style="display:flex;justify-content:space-between;font:700 42px SG;color:#0B2459;letter-spacing:-.02em"><span>Sorteo de Navidad</span><span style="color:#8a641a">22 DIC</span></div><div class=reels><div class=reel></div><div class=reel></div><div class=reel></div><div class=reel></div><div class=reel></div></div><div style="margin-top:32px;height:88px;background:repeating-linear-gradient(90deg,#0B2459 0 5px,#0000 5px 11px,#0B2459 11px 13px,#0000 13px 22px,#0B2459 22px 30px,#0000 30px 37px);opacity:.85"></div></div></div><div id=stamp>NO PREMIADO</div></div>
+ <div id=web><div id=bar><i></i><i></i><i></i><div id=u><div class=url>turestaurante.es</div><div class=url>tupeluqueria.es</div><div class=url>tutaller.es</div></div></div>
+  <div class=site id=site0 style="background:#FBF6EA;color:#112240"><div class=nm data-b=0>Tu restaurante</div><div class=nav data-b=1><span>Carta</span><span>Reservas</span></div><div class=hh data-b=2>Mesa lista<br>esta noche</div><div class=btn data-b=4>Reservar</div>
+   <svg class=art data-b=3 viewBox="0 0 200 200"><circle cx=100 cy=100 r=96 fill="#0B2459"/><circle cx=100 cy=100 r=74 fill="#fff"/><circle cx=100 cy=100 r=56 fill="#F1E3C0"/><path d="M62 104a38 38 0 0 1 76 0z" fill="#C89B3C"/><rect x=56 y=104 width=88 height=10 rx=5 fill="#0B2459"/><circle cx=100 cy=62 r=6 fill="#0B2459"/></svg>
+   <div class=cards><div data-b=5 style="background:#fff">Carta<small>De temporada</small></div><div data-b=6 style="background:#fff">Reservas<small>Online, 24 h</small></div><div data-b=7 style="background:#fff">Llegar<small>Ver mapa</small></div></div></div>
+  <div class=site id=site1 style="background:#0B2459;color:#fff"><div class=nm data-b=0>Tu peluquería</div><div class=nav data-b=1><span>Estilos</span><span>Citas</span></div><div class=hh data-b=2>Tu próximo<br>cambio</div><div class=btn data-b=4>Pedir cita</div>
+   <svg class=art data-b=3 viewBox="0 0 200 200"><circle cx=100 cy=100 r=96 fill="#C89B3C"/><g fill=none stroke="#0B2459" stroke-width=11 stroke-linecap=round><circle cx=64 cy=140 r=17 /><circle cx=136 cy=140 r=17 /><path d="M74 126 126 46M126 126 74 46"/></g></svg>
+   <div class=cards><div data-b=5 style="background:#1d3a78">Corte<small>30 min</small></div><div data-b=6 style="background:#1d3a78">Color<small>90 min</small></div><div data-b=7 style="background:#1d3a78">Barba<small>20 min</small></div></div></div>
+  <div class=site id=site2 style="background:#F7F8FA;color:#112240"><div class=nm data-b=0>Tu taller</div><div class=nav data-b=1><span>Servicios</span><span>Contacto</span></div><div class=hh data-b=2>Tu coche,<br>como nuevo</div><div class=btn id=btn2 data-b=4 style="background:#0B2459;color:#fff">Pide cita</div>
+   <svg class=art data-b=3 viewBox="0 0 200 200"><circle cx=100 cy=100 r=96 fill="#D9DEE5"/><path d="M40 118c0-14 8-18 18-20l14-26c3-5 6-7 12-7h36c6 0 10 2 13 7l14 26c10 2 15 8 15 20v14H40z" fill="#0B2459"/><path d="M76 96l10-19h11v19zM104 96V77h14l11 19z" fill="#fff"/><circle cx=68 cy=132 r=16 fill="#C89B3C" stroke="#D9DEE5" stroke-width=5 /><circle cx=134 cy=132 r=16 fill="#C89B3C" stroke="#D9DEE5" stroke-width=5 /></svg>
+   <div class=cards><div data-b=5 style="background:#fff">Revisión<small>El mismo día</small></div><div data-b=6 style="background:#fff">Neumáticos<small>Con montaje</small></div><div data-b=7 style="background:#fff">Frenos<small>Con garantía</small></div></div></div>
+ </div></div></div>
+<canvas id=gl></canvas>
+<div class=sc id=s1><div class=T style="top:255px;font-size:186px"><div class=ln>¿No te ha</div><div class=ln>tocado la</div><div class="ln g">lotería?</div></div></div>
+<div class=sc id=s2><div class=T style="top:300px;font-size:142px"><div class=ln>¿Otro año</div><div class=ln>sin premio?</div></div></div>
+<div class=sc id=s3><div class=T style="top:190px;font-size:92px"><div class=ln>Te puede tocar</div></div><div class=T style="top:280px;font-size:184px"><div class=ln>una web</div><div class="ln g">gratis</div></div>
+ <div class=T style="top:690px;font-size:84px"><div class=ln>para tu negocio</div></div></div>
+<svg class=cur id=cur viewBox="0 0 46 60"><path d="M7 4v42l10-9 7 17 8-3-7-17h14z" fill="#fff" stroke="#0B2459" stroke-width=3 stroke-linejoin=round /></svg>
+<div class="bg" id=navy></div><div class="bg" id=lite2 style="visibility:hidden"></div>
+<div class=sc id=s4a style="z-index:7;color:#fff"><div class="T h" style="top:255px;font-size:178px"><div class=ln>Escribe</div></div><div class="T f" style="top:1055px;font-size:84px"><div class=ln>en comentarios</div></div>
+ <div id=cbar><span id=ph>Añade un comentario</span><span id=typed>X</span><i id=caret></i><div id=send><svg width=50 height=50 viewBox="0 0 24 24" fill=none stroke="#fff" stroke-width=2.6 stroke-linecap=round stroke-linejoin=round><path d="M12 20V4M5 11l7-7 7 7"/></svg></div></div><div id=sent>¡Ya participas!</div></div>
+<div class=sc id=s4b style="z-index:7;color:#fff"><div class="T h1" style="top:330px;font-size:178px"><div class=ln>o síguenos</div></div><div class="T h2" style="top:290px;font-size:142px"><div class=ln>y entras en</div><div class=ln style="color:#E3BC66">el sorteo</div></div>
+ <div id=prof><img src=logo.png style="position:absolute;left:110px;width:600px;top:85px"><div style="position:absolute;left:0;right:0;top:275px;text-align:center;font:600 42px MR;color:#6B7280">Webs para negocios</div><div id=fol><span id=f0>Seguir</span><span id=f1>Siguiendo ✓</span></div><div id=rip></div></div>
+ <svg class=cur id=cur2 viewBox="0 0 46 60"><path d="M7 4v42l10-9 7 17 8-3-7-17h14z" fill="#fff" stroke="#0B2459" stroke-width=3 stroke-linejoin=round /></svg></div>
+<div class=sc id=s5 style="z-index:7"><img id=logo src=logo.png style="position:absolute;left:130px;width:820px;top:270px"><div class="T h" style="top:560px;font-size:138px"><div class="ln g">Web gratis</div><div class=ln style="font-size:92px">para tu negocio</div></div>
+ <div style="position:absolute;left:0;right:0;top:910px;display:flex;justify-content:center;align-items:center;gap:28px"><div class=chip id=ch1 style="background:#C89B3C;color:#0B2459">Escribe X</div><div id=oo style="font:700 50px MR">o</div><div class=chip id=ch2 style="background:#0B2459;color:#fff">Síguenos</div></div></div>
+<script type=module src=b.js></script>
